@@ -14,7 +14,7 @@ This App was created in several steps:
   * Inject Bower Dependencies with Wiredep
   * Inject with Gulp-Inject
   * Auto-restart with Nodemon
-7. [Add a Templating Engine - EJS](https://github.com/mpolinowski/node_express_git/wiki/07-add-a-templating-engine---ejs)
+7. [Add a Templating Engine - EJS](https://github.com/mpolinowski/node_express_git/wiki/07-Add-a-Templating-Engine---EJSs)
 8. [Adding a Page Navigation with Routing](https://github.com/mpolinowski/node_express_git/wiki/08-adding-a-page-navigation-with-routing)
 9. [Adding a Router for the Listview of our Book Page](https://github.com/mpolinowski/node_express_git/wiki/09-adding-a-router-for-the-listview-of-our-book-page)
   * Adding a Route to Render
