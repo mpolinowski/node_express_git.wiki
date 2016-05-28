@@ -15,8 +15,8 @@ This App was created in several steps:
   * Inject with Gulp-Inject
   * Auto-restart with Nodemon
 7. [Add a Templating Engine - EJS](https://github.com/mpolinowski/node_express_git/wiki/07-Add-a-Templating-Engine---EJSs)
-8. [Adding a Page Navigation with Routing](https://github.com/mpolinowski/node_express_git/wiki/08-adding-a-page-navigation-with-routing)
-9. [Adding a Router for the Listview of our Book Page](https://github.com/mpolinowski/node_express_git/wiki/09-adding-a-router-for-the-listview-of-our-book-page)
+8. [Adding a Page Navigation with Routing](https://github.com/mpolinowski/node_express_git/wiki/08-Adding-a-Page-Navigation-with-Routing)
+9. [Adding a Router for the Listview of our Book Page](https://github.com/mpolinowski/node_express_git/wiki/09-Adding-a-Router-for-the-Listview-of-our-Book-Page)
   * Adding a Route to Render
   * Adding some Books to the Book View
 10. [Cleaning up app.js with Routers](https://github.com/mpolinowski/node_express_git/wiki/10_cleaning_up_the_app_file_with_routers)
