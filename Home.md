@@ -2,3 +2,25 @@
 
 
 This code is part of a training in web development with **Node.js**. **EJS** will be used as template engine for rendering HTML out of **Express**. The library application will use **MongoDB** to store information about books and authors - but will also employ the [GoodReads API](https://www.goodreads.com/api) to provide more details on each. **Passport.js** is used for local security.
+
+This App was created in several steps:
+
+1. [Install Node.js and Express.js to serve our Web Application](https://github.com/mpolinowski/node_express_git/wiki/1-Install-Node-Express)
+2. [Add Start Script](#2-add-start-script)
+3. [Add Routing (Hello World)](#3-add-routing-hello-world)
+4. [Serve Static Files](#4-serve-static-files)
+5. [Add Bower to the Project](#5-add-bower-to-the-project)
+6. [Add Gulp to the Project](#6-add-gulp-to-the-project)
+  * [Inject Bower Dependencies with Wiredep](#inject-bower-dependencies-with-wiredep)
+  * [Inject with Gulp-Inject](#inject-with-gulp-inject)
+  * [Auto-restart with Nodemon](#auto-restart-with-nodemon)
+7. [Add a Templating Engine - EJS](#7-add-a-templating-engine---ejs)
+8. [Adding a Page Navigation with Routing](#8-adding-a-page-navigation-with-routing)
+9. [Adding a Router for the Listview of our Book Page](#9-adding-a-router-for-the-listview-of-our-book-page)
+  * [Adding a Route to Render](#adding-a-route-to-render)
+  * [Adding some Books to the Book View](#adding-some-books-to-the-book-view)
+10. [Cleaning up app.js with Routers](#10_cleaning_up_the_app_file_with_routers)
+11. [Creating a Single Book by ID Route & View](#11-creating-a-single-book-by-id-route--view)
+12. [Cleaning up our routes by creating a variable for the NAV element](#12-cleaning-up-our-routes-by-creating-a-variable-for-the-nav-element)
+13. [Adding MongoDB](#13-adding-mongodb)
+14. 
