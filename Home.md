@@ -23,5 +23,9 @@ This App was created in several steps:
 11. [Creating a Single Book by ID Route & View](https://github.com/mpolinowski/node_express_git/wiki/11-Creating-a-Single-Book-by-ID-Route-&-View)
 12. [Cleaning up our routes by creating a variable for the NAV element](https://github.com/mpolinowski/node_express_git/wiki/12-cleaning-up-our-routes-by-creating-a-variable-for-the-nav-element)
 13. [Adding MongoDB](https://github.com/mpolinowski/node_express_git/wiki/13-Adding-MongoDB)
+  * Download and Install MongoDB
+  * Create adminRoutes to populate the Database
 14. [Use the MongoDB Response](https://github.com/mpolinowski/node_express_git/wiki/14-Use-the-MongoDB-Response)
+  * Select Many
+  * Select One
 15. [Authentication with Passport.js](#)
