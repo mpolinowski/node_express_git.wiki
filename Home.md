@@ -19,8 +19,8 @@ This App was created in several steps:
 9. [Adding a Router for the Listview of our Book Page](https://github.com/mpolinowski/node_express_git/wiki/09-Adding-a-Router-for-the-Listview-of-our-Book-Page)
   * Adding a Route to Render
   * Adding some Books to the Book View
-10. [Cleaning up app.js with Routers](https://github.com/mpolinowski/node_express_git/wiki/10_cleaning_up_the_app_file_with_routers)
-11. [Creating a Single Book by ID Route & View](https://github.com/mpolinowski/node_express_git/wiki/11-creating-a-single-book-by-id-route--view)
+10. [Cleaning up app.js with Routers](https://github.com/mpolinowski/node_express_git/wiki/10-Cleaning-up-the-App-File-with-Routers)
+11. [Creating a Single Book by ID Route & View](https://github.com/mpolinowski/node_express_git/wiki/11-Creating-a-Single-Book-by-ID-Route-&-View)
 12. [Cleaning up our routes by creating a variable for the NAV element](https://github.com/mpolinowski/node_express_git/wiki/12-cleaning-up-our-routes-by-creating-a-variable-for-the-nav-element)
-13. [Adding MongoDB](#13-adding-mongodb)
+13. [Adding MongoDB](#)
 14. 
