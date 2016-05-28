@@ -5,18 +5,18 @@ This code is part of a training in web development with **Node.js**. **EJS** wil
 
 This App was created in several steps:
 
-1. [Install Node.js and Express.js to serve our Web Application](https://github.com/mpolinowski/node_express_git/wiki/1-Install-Node-Express)
-2. [Add Start Script](https://github.com/mpolinowski/node_express_git/wiki/2-Add-Start-Script)
-3. [Add Routing (Hello World)](https://github.com/mpolinowski/node_express_git/wiki/3-Add-Routing-(Hello-World))
-4. [Serve Static Files](https://github.com/mpolinowski/node_express_git/wiki/4-Serve-Static-Files)
-5. [Add Bower to the Project](https://github.com/mpolinowski/node_express_git/wiki/5-Add-Bower-To-The-Project)
-6. [Add Gulp to the Project](https://github.com/mpolinowski/node_express_git/wiki/6-add-gulp-to-the-project)
+1. [Install Node.js and Express.js to serve our Web Application](https://github.com/mpolinowski/node_express_git/wiki/01-Install-Node-Express)
+2. [Add Start Script](https://github.com/mpolinowski/node_express_git/wiki/02-Add-Start-Script)
+3. [Add Routing (Hello World)](https://github.com/mpolinowski/node_express_git/wiki/03-Add-Routing-(Hello-World))
+4. [Serve Static Files](https://github.com/mpolinowski/node_express_git/wiki/04-Serve-Static-Files)
+5. [Add Bower to the Project](https://github.com/mpolinowski/node_express_git/wiki/05-Add-Bower-To-The-Project)
+6. [Add Gulp to the Project](https://github.com/mpolinowski/node_express_git/wiki/06-add-gulp-to-the-project)
   * Inject Bower Dependencies with Wiredep
   * Inject with Gulp-Inject
   * Auto-restart with Nodemon
-7. [Add a Templating Engine - EJS](https://github.com/mpolinowski/node_express_git/wiki/7-add-a-templating-engine---ejs)
-8. [Adding a Page Navigation with Routing](https://github.com/mpolinowski/node_express_git/wiki/8-adding-a-page-navigation-with-routing)
-9. [Adding a Router for the Listview of our Book Page](https://github.com/mpolinowski/node_express_git/wiki/9-adding-a-router-for-the-listview-of-our-book-page)
+7. [Add a Templating Engine - EJS](https://github.com/mpolinowski/node_express_git/wiki/07-add-a-templating-engine---ejs)
+8. [Adding a Page Navigation with Routing](https://github.com/mpolinowski/node_express_git/wiki/08-adding-a-page-navigation-with-routing)
+9. [Adding a Router for the Listview of our Book Page](https://github.com/mpolinowski/node_express_git/wiki/09-adding-a-router-for-the-listview-of-our-book-page)
   * Adding a Route to Render
   * Adding some Books to the Book View
 10. [Cleaning up app.js with Routers](https://github.com/mpolinowski/node_express_git/wiki/10_cleaning_up_the_app_file_with_routers)
