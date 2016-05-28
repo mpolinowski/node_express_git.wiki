@@ -10,10 +10,10 @@ This App was created in several steps:
 3. [Add Routing (Hello World)](https://github.com/mpolinowski/node_express_git/wiki/3-Add-Routing-Hello-World)
 4. [Serve Static Files](https://github.com/mpolinowski/node_express_git/wiki/4-Serve-Static-Files)
 5. [Add Bower to the Project](https://github.com/mpolinowski/node_express_git/wiki/5-Add-Bower-To-The-Project)
-6. [Add Gulp to the Project](https://github.com/mpolinowski/node_express_git/wiki/#6-add-gulp-to-the-project)
+6. [Add Gulp to the Project](https://github.com/mpolinowski/node_express_git/wiki/6-add-gulp-to-the-project)
   * Inject Bower Dependencies with Wiredep
   * Inject with Gulp-Inject
-  * [Auto-restart with Nodemon](#auto-restart-with-nodemon)
+  * Auto-restart with Nodemon
 7. [Add a Templating Engine - EJS](#7-add-a-templating-engine---ejs)
 8. [Adding a Page Navigation with Routing](#8-adding-a-page-navigation-with-routing)
 9. [Adding a Router for the Listview of our Book Page](#9-adding-a-router-for-the-listview-of-our-book-page)
