@@ -7,7 +7,7 @@ This App was created in several steps:
 
 1. [Install Node.js and Express.js to serve our Web Application](https://github.com/mpolinowski/node_express_git/wiki/1-Install-Node-Express)
 2. [Add Start Script](https://github.com/mpolinowski/node_express_git/wiki/2-Add-Start-Script)
-3. [Add Routing (Hello World)](https://github.com/mpolinowski/node_express_git/wiki/3-Add-Routing-Hello-World)
+3. [Add Routing (Hello World)](https://github.com/mpolinowski/node_express_git/wiki/3-Add-Routing-(Hello-World))
 4. [Serve Static Files](https://github.com/mpolinowski/node_express_git/wiki/4-Serve-Static-Files)
 5. [Add Bower to the Project](https://github.com/mpolinowski/node_express_git/wiki/5-Add-Bower-To-The-Project)
 6. [Add Gulp to the Project](https://github.com/mpolinowski/node_express_git/wiki/6-add-gulp-to-the-project)
