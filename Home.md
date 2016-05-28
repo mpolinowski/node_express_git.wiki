@@ -6,10 +6,10 @@ This code is part of a training in web development with **Node.js**. **EJS** wil
 This App was created in several steps:
 
 1. [Install Node.js and Express.js to serve our Web Application](https://github.com/mpolinowski/node_express_git/wiki/1-Install-Node-Express)
-2. [Add Start Script](#2-add-start-script)
-3. [Add Routing (Hello World)](#3-add-routing-hello-world)
-4. [Serve Static Files](#4-serve-static-files)
-5. [Add Bower to the Project](#5-add-bower-to-the-project)
+2. [Add Start Script](https://github.com/mpolinowski/node_express_git/wiki/2-Add-Start-Script)
+3. [Add Routing (Hello World)](https://github.com/mpolinowski/node_express_git/wiki/3-Add-Routing-Hello-World)
+4. [Serve Static Files](https://github.com/mpolinowski/node_express_git/wiki/4-Serve-Static-Files)
+5. [Add Bower to the Project](https://github.com/mpolinowski/node_express_git/wiki/5-Add-Bower-To-The-Project)
 6. [Add Gulp to the Project](#6-add-gulp-to-the-project)
   * [Inject Bower Dependencies with Wiredep](#inject-bower-dependencies-with-wiredep)
   * [Inject with Gulp-Inject](#inject-with-gulp-inject)
