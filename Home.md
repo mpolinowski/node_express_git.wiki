@@ -28,4 +28,8 @@ This App was created in several steps:
 14. [Use the MongoDB Response](https://github.com/mpolinowski/node_express_git/wiki/14-Use-the-MongoDB-Response)
   * Select Many
   * Select One
-15. [Authentication with Passport.js](#)
+15. [Creating a SignIn Form on Index.ejs](https://github.com/mpolinowski/node_express_git/wiki/15-Creating-a-SignIn-Form-on-Index.ejs)
+16. [Creating the Authentication Route](https://github.com/mpolinowski/node_express_git/wiki/16-Creating-the-Authentication-Route)
+17. [Adding Passport.js Middleware](https://github.com/mpolinowski/node_express_git/wiki/17-Adding-Passport.js-Middleware)
+18. [Authentication with Local Strategy](https://github.com/mpolinowski/node_express_git/wiki/18-Authentication-with-Local-Strategy)
+19. [Saving the User to MongoDB](#)
