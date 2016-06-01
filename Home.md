@@ -33,5 +33,5 @@ This App was created in several steps:
 17. [Adding Passport.js Middleware](https://github.com/mpolinowski/node_express_git/wiki/17-Adding-Passport.js-Middleware)
 18. [Authentication with Local Strategy](https://github.com/mpolinowski/node_express_git/wiki/18-Authentication-with-Local-Strategy)
 19. [Saving the User to MongoDB](https://github.com/mpolinowski/node_express_git/wiki/19-Saving-the-User-to-MongoDB)
-20. [User SignIn from mongoDB]()
-21. [Verifying User in DB](https://github.com/mpolinowski/node_express_git/wiki/User-SignIn-from-MongoDB)
+20. [User signIn from mongoDB](https://github.com/mpolinowski/node_express_git/wiki/20-User-signIn-from-MongoDB)
+21. [Verifying User in DB](#)
